@@ -2,7 +2,7 @@
 
 Two data projects from my data analytics internship at Studify: an exploratory analysis of an education-platform user dataset, and a reusable Streamlit app that analyses any CSV file.
 
-**Live demo (Task 28):** [PASTE_STREAMLIT_URL](PASTE_STREAMLIT_URL)
+**Live demo (Task 28):** [https://studifysuccess-csv-analyzer.streamlit.app/](https://studifysuccess-csv-analyzer.streamlit.app/)
 
 ## Projects
 
