@@ -1,0 +1,45 @@
+Record_ID,Class,Subject,Type,Country,Class_Number,Shared_Name_Or_Email,Shared_Phone,Subject_Count,Subject_Record_Type
+R01,Class 11th,Some Basic Concepts of Chemistry; Structure of Atom; Classification of Elements; Chemical Bonding and Molecular Structure; States of Matter; Thermodynamics; Equilibrium; Redox Reaction; Hydrogen; S-block Elements; P-block Elements; Organic Chemistry,Teacher,India,11,False,False,12,Multiple subjects
+R02,Class 12th,Physics,Student,India,12,False,False,1,Single subject
+R03,Class 11th,Changing Cultural Traditions; Displacing Indigenous People; Paths to Modernisation,Teacher,India,11,False,False,3,Multiple subjects
+R04,Class 6th,Science; Social Studies; Maths,Student,India,6,False,False,3,Multiple subjects
+R05,Class 11th,Solar Radiation; Heat Balance and Temperature,Student,India,11,False,False,2,Multiple subjects
+R06,Class 12th,Biology,Teacher,India,12,False,False,1,Single subject
+R07,Class 12th,Biotechnology: Principles and Processes,Student,India,12,False,False,1,Single subject
+R08,Class 12th,Nature and Significance of Management; Principles of Management; Business Environment; Planning; Organising; Staffing; Directing; Controlling; Financial Management; Marketing; Consumer Protection,Student,India,12,False,False,11,Multiple subjects
+R09,Class 12th,Business Studies,Student,India,12,False,False,1,Single subject
+R10,Class 11th,Economics,Teacher,India,11,False,False,1,Single subject
+R11,Class 11th,Biology,Student,India,11,False,False,1,Single subject
+R12,Class 11th,Writing and City Life; An Empire Across Three Continents; Nomadic Empires; The Three Orders; Changing Cultural Traditions; Displacing Indigenous People; Paths to Modernisation,Student,India,11,False,False,7,Multiple subjects
+R13,Class 11th,Chemistry,Student,India,11,False,False,1,Single subject
+R14,Class 10th,Science,Student,India,10,False,False,1,Single subject
+R15,Class 12th,Biology,Student,India,12,False,True,1,Single subject
+R16,Class 12th,Reproductive Health; Principles of Inheritance and Variation; Molecular Basis of Inheritance; Evolution; Human Health and Diseases; Microbes in Human Welfare,Student,India,12,False,True,6,Multiple subjects
+R17,Class 11th,Chemistry,Student,India,11,False,False,1,Single subject
+R18,Class 12th,Chemistry,Student,India,12,False,False,1,Single subject
+R19,Class 11th,Chemical Bonding and Molecular Structure; States of Matter; Thermodynamics; Equilibrium; Redox Reaction,Teacher,India,11,True,False,5,Multiple subjects
+R20,Class 11th,Chemical Bonding and Molecular Structure; States of Matter; Thermodynamics; Equilibrium; Redox Reaction,Student,India,11,True,False,5,Multiple subjects
+R21,Class 11th,"Motion in a Plane; Laws of Motion; Work, Energy and Power; System of Particles and Rotational Motion; Gravitation",Student,India,11,False,False,5,Multiple subjects
+R22,Class 12th,Reproductive Health; Principles of Inheritance and Variation; Molecular Basis of Inheritance,Student,India,12,False,False,3,Multiple subjects
+R23,Class 12th,Biology,Student,India,12,False,False,1,Single subject
+R24,Class 11th,Biology; Chemistry; Physics; English,Student,India,11,False,False,4,Multiple subjects
+R25,Class 12th,"Bricks, Beads and Bones; Kings, Farmers and Towns; Early States and Economies; Kinship, Caste and Class; Early Societies; Thinkers",Student,India,12,False,False,6,Multiple subjects
+R26,Class 12th,The Last Lesson; The Lost Spring; Deep Water; The Rattrap; Indigo; Poets and Pancakes; The Interview; Going Places; My Mother at Sixty-six; An Elementary School Classroom in a Slum; Keeping Quiet; A Thing of Beauty; Aunt Jennifer's Tiger,Student,India,12,False,False,13,Multiple subjects
+R27,Class 9th,Science,Teacher,India,9,False,False,1,Single subject
+R28,Class 11th,Chemistry,Student,India,11,False,False,1,Single subject
+R29,Class 11th,Chemistry,Student,India,11,False,False,1,Single subject
+R30,Class 11th,Geography,Student,India,11,False,False,1,Single subject
+R31,Class 12th,Economics,Student,India,12,False,False,1,Single subject
+R32,Class 10th,Science,Student,India,10,False,False,1,Single subject
+R33,Class 12th,Chemistry,Student,India,12,False,False,1,Single subject
+R34,Class 12th,Accountancy,Student,India,12,False,False,1,Single subject
+R35,Class 10th,Carbon and Its Compounds,Parent,India,10,False,False,1,Single subject
+R36,Class 11th,Physics,Student,Unknown,11,False,False,1,Single subject
+R37,Class 6th,Science,Parent,Unknown,6,False,False,1,Single subject
+R38,Class 11th,Chemical Bonding and Molecular Structure,Student,Unknown,11,False,False,1,Single subject
+R39,Class 8th,Science,Teacher,Unknown,8,False,False,1,Single subject
+R40,Class 11th,Some Basic Concepts of Chemistry; Structure of Atom; Classification of Elements; Chemical Bonding and Molecular Structure; States of Matter; Thermodynamics; Equilibrium; Redox Reaction; Hydrogen; S-block Elements; P-block Elements; Organic Chemistry,Student,Unknown,11,False,False,12,Multiple subjects
+R41,Class 8th,Science,Student,Unknown,8,False,False,1,Single subject
+R42,Class 12th,Biology; Chemistry; Physics,Student,Unknown,12,False,False,3,Multiple subjects
+R43,Class 12th,Business Environment; Planning; Directing; Marketing; Consumer Protection,Student,Unknown,12,False,False,5,Multiple subjects
+R44,Class 11th,"Introduction; Meaning, Scope and Importance of Statistics; Collection of Data; Organisation of Data; Tabular Presentation; Diagrammatic Presentation; Graphical Presentation; Measures of Central Tendency",Student,Unknown,11,False,False,8,Multiple subjects

@@ -1,0 +1,10 @@
+1. The dataset has 44 records and 7 columns. Only Country has missing values (9 records, 20.5%).
+2. User types: Student 35 (79.5%), Teacher 7 (15.9%), Parent 2 (4.5%).
+3. Class 11th and Class 12th together account for 36 of 44 records (81.8%).
+4. Among the 35 students, 31 (88.6%) are in Class 11th or Class 12th.
+5. Every record with a known country is from India: 35 records (79.5%); the other 9 (20.5%) have no country.
+6. Records with no country by user type: Student 7 of 35, Parent 1 of 2, Teacher 1 of 7.
+7. 18 of 44 records (40.9%) list multiple subjects; by user type: Student 15 of 35, Teacher 3 of 7, Parent 0 of 2.
+8. Counting the unsplit Subject column gives 27 distinct values; splitting on ';' gives 83 distinct subjects and 139 subject mentions from 44 records.
+9. Most frequent subjects (records mentioning them): Chemistry 8 (18.2%), Science 7 (15.9%), Biology 6 (13.6%). The Subject column mixes subject names and chapter topics.
+10. Duplicates: 0 exact duplicate rows; 2 records share an email and 2 share a name (different user type and phone); 2 share a phone number with different names. All 44 emails are in a valid format (0 invalid) and 44 of 44 phones have 10 digits.
