@@ -1,7 +1,7 @@
 """Build Studify_Submission.zip from the two project folders.
 
 Run from the Studify_Internship folder:
-    python make_submission.py                      (raw CSV with personal data is left out)
+    python make_submission.py                      (deliverables only; raw CSV is left out)
     python make_submission.py --include-raw-data   (only if your team lead wants the raw CSV)
 """
 import re
@@ -19,16 +19,18 @@ PII_COLUMNS = ["Name", "Email", "Phone"]
 
 SKIP_DIRS = {"venv", "__pycache__", ".ipynb_checkpoints", "__MACOSX", ".git"}
 SKIP_FILES = {".DS_Store", ZIP_PATH.name}
+
+# Not part of what the team lead asked for. Delete a name from these sets to include it.
+LEAVE_OUT_FILES = {"README.md", "Task_27_Exploratory_Data_Analysis.html", "make_test_files.py"}
+LEAVE_OUT_FOLDERS = {"data"}   # raw and intermediate data (the raw CSV has personal information)
 TEXT_SUFFIXES = {".ipynb", ".html", ".txt", ".md", ".py", ".csv", ".json"}
 
 REQUIRED_FILES = [
     "Task_27_EDA/Task_27_Exploratory_Data_Analysis.ipynb",
     "Task_27_EDA/Task_27_EDA_Report.pdf",
-    "Task_27_EDA/README.md",
     "Task_27_EDA/Task_27_observations.txt",
     "Task_28_Data_Automation/app.py",
     "Task_28_Data_Automation/requirements.txt",
-    "Task_28_Data_Automation/README.md",
 ]
 MINIMUM_COUNTS = [
     ("Task_27_EDA/visualizations", "*.png", 8),
@@ -48,7 +50,11 @@ def files_to_pack(include_raw_data):
                 continue
             if any(part in SKIP_DIRS for part in relative_parts):
                 continue
-            if path == RAW_CSV and not include_raw_data:
+            if path == RAW_CSV:
+                if include_raw_data:
+                    files.append(path)
+                continue
+            if path.name in LEAVE_OUT_FILES or any(part in LEAVE_OUT_FOLDERS for part in relative_parts[1:-1]):
                 continue
             files.append(path)
     return files
